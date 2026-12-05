@@ -97,7 +97,7 @@
   {
     "date_utc":"2026-12-04",
     "headline":"Hail-hardened modules \u2013 promise, limitation and the procurement gap",
-    "summary_80w":"Tracker stow technology and resilient hardware have emerged as the solar industry\u2019s main solutions to hail damage. Michael Perron examines the economic decisions behind choosing what combination of module durability and tracker capability offers the greatest resilience per invested dollar",
+    "summary_80w":"Tracker stow technology and resilient hardware have emerged as the solar industry\u2019s main solutions to hail damage. Michael Perron examines the economic decisions behind choosing what combination of module durability and tracker capability offers the greatest resilience per invested dollar.",
     "region":"Global",
     "country":"",
     "category":"tech",
@@ -155,6 +155,38 @@
     ],
     "source_name":"PV-Tech",
     "source_url":"https:\/\/www.pv-tech.org\/victoria-election-coalition-government-solar-gas-sec-australia\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-04",
+    "headline":"Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
+    "summary_80w":"US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-04",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory\/",
     "reliability":"trade",
     "notes":""
   },
@@ -1281,7 +1313,7 @@
   {
     "date_utc":"2026-12-01",
     "headline":"The importance of solar module recycling; not shredding, offshoring or landfilling",
-    "summary_80w":"With PV waste volumes already mounting as deployment grows, but current recycling practices in the industry fall short of what is needed.",
+    "summary_80w":"With PV waste volumes already mounting as deployment grows, current industry recycling practices fall short of what is needed.",
     "region":"Global",
     "country":"",
     "category":"tech",
@@ -3170,38 +3202,6 @@
     ],
     "source_name":"Energy Storage News",
     "source_url":"https:\/\/www.energy-storage.news\/apa-starts-work-on-104mwh-solar-plus-storage-project-in-australia\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-11-24",
-    "headline":"Japan\u2019s expanding BESS market and its uncertain progress",
-    "summary_80w":"As Japan\u2019s battery storage market expands, BloombergNEF's Umer Sadiq discusses its nuances and uncertainties with ESN Premium.",
-    "region":"Global",
-    "country":"",
-    "category":"tech",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-11-24",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/japans-expanding-bess-market-and-its-uncertain-progress\/",
     "reliability":"trade",
     "notes":""
   }
