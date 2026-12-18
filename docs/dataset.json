@@ -33,6 +33,39 @@
   },
   {
     "date_utc":"2026-12-18",
+    "headline":"Making the most of every ray: the next chapter of solar and energy storage",
+    "summary_80w":"As renewable energy enters a new phase, the convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-18",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV",
+      "storage"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-18",
     "headline":"India\u2019s MNRE proposes ALMM regime for solar inverters",
     "summary_80w":"India\u2019s MNRE has proposed an ALMM for solar inverters, which would restrict covered projects to inverters cleared by the ministry.",
     "region":"India",
@@ -124,6 +157,38 @@
     ],
     "source_name":"PV-Tech",
     "source_url":"https:\/\/www.pv-tech.org\/recurrent-energy-begins-commercial-operations-arizona-solar-bess-projects\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-18",
+    "headline":"Interview: BW ESS\u2019s Erik Str\u00f8ms\u00f8 on expansion, MACSE returns and BESS supplier consolidation",
+    "summary_80w":"We catch up with the CEO of BESS owner-operator BW ESS Erik Str\u00f8ms\u00f8 following a busy 2026, with the company now among Europe\u2019s leading owner-operators.",
+    "region":"Europe",
+    "country":"EU",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-18",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation\/",
     "reliability":"trade",
     "notes":""
   },
@@ -2510,38 +2575,6 @@
   },
   {
     "date_utc":"2026-12-09",
-    "headline":"US ROUND-UP: Consumers Energy, Vesper and GoodFinch advance solar portfolio",
-    "summary_80w":"US energy companies have announced new solar projects, expanded financing facilities and a 525MW distributed solar portfolio acquisition.",
-    "region":"Global",
-    "country":"",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-09",
-    "impact_score_1to5":4,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/us-round-up-consumers-energy-vesper-goodfinch-advance-solar-portfolio\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-09",
     "headline":"New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan",
     "summary_80w":"The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
     "region":"Global",
@@ -3182,38 +3215,6 @@
     ],
     "source_name":"Energy Storage News",
     "source_url":"https:\/\/www.energy-storage.news\/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-07",
-    "headline":"Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia",
-    "summary_80w":"Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.",
-    "region":"Global",
-    "country":"",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-07",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia\/",
     "reliability":"trade",
     "notes":""
   }
