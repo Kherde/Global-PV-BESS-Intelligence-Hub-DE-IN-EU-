@@ -1,6 +1,134 @@
 [
   {
     "date_utc":"2026-12-21",
+    "headline":"LEAG and HyperStrong partner for second 1.6GWh BESS in Germany",
+    "summary_80w":"Power firm LEAG and system integrator HyperStrong have partnered for a 400MW\/1.6GWh BESS in Germany, the Mehrum Power Plant, their second project of that size.",
+    "region":"Germany",
+    "country":"DE",
+    "category":"project",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-21",
+    "impact_score_1to5":4,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-21",
+    "headline":"Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
+    "summary_80w":"The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW\/2,800MWh Trimount energy storage project in the US state.",
+    "region":"Global",
+    "country":"",
+    "category":"project",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-21",
+    "impact_score_1to5":4,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-21",
+    "headline":"New Jersey approves 810MW of BESS through state energy storage programme",
+    "summary_80w":"The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
+    "region":"Global",
+    "country":"",
+    "category":"project",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-21",
+    "impact_score_1to5":4,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-21",
+    "headline":"India\u2019s MNRE presses ahead with ALMM II start date, offers only limited exemptions",
+    "summary_80w":"India\u2019s Ministry of New and Renewable Energy has confirmed full implementation of its ALMM List-II rules for solar cells in 2027, with only limited exemptions.",
+    "region":"India",
+    "country":"IN",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-21",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/india-almm-ii-solar-cells-no-extension-beyond-end-2026\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-21",
     "headline":"AIKO seeks injunction against GCL over back contact solar patent",
     "summary_80w":"Chinese PV manufacturer AIKO has filed for a preliminary injunction against fellow manufacturer GCL over a back-contact solar patent.",
     "region":"Global",
@@ -2801,38 +2929,6 @@
   },
   {
     "date_utc":"2026-12-09",
-    "headline":"Egypt launches 1GW industrial rooftop solar programme",
-    "summary_80w":"Egypt\u2019s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.",
-    "region":"Global",
-    "country":"",
-    "category":"market",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-09",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/egypt-launches-1gw-industrial-rooftop-solar-programme\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-09",
     "headline":"Monsson on Romania and CEE BESS market development, supplier dynamics, and building in-house capabilities",
     "summary_80w":"The Romanian grid-scale market has emerged as one of Europe\u2019s busiest in the past few years, but what are the views and strategy of one of its early-movers?",
     "region":"Europe",
@@ -3119,103 +3215,6 @@
     ],
     "source_name":"Energy Storage News",
     "source_url":"https:\/\/www.energy-storage.news\/sonnen-usa-ceo-german-insolvency-quite-tragic-but-us-business-is-stronger-than-ever\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-08",
-    "headline":"Finland\u2019s Merus Power raises revenue guidance; 100MW BESS deal \u2018further strengthens outlook\u2019",
-    "summary_80w":"Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-    "region":"Global",
-    "country":"",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-08",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-08",
-    "headline":"UK regulator makes \u2018Final Decision\u2019 to fund 16 LDES projects, paving way for 137GWh of new capacity",
-    "summary_80w":"UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
-    "region":"Global",
-    "country":"",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-08",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-08",
-    "headline":"The rise of sodium-ion for BESS applications: technology, market and bankability outlook",
-    "summary_80w":"Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
-    "region":"Global",
-    "country":"",
-    "category":"tech",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-08",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook\/",
     "reliability":"trade",
     "notes":""
   }
