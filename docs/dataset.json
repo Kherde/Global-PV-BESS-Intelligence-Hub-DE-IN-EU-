@@ -33,6 +33,38 @@
   },
   {
     "date_utc":"2026-12-24",
+    "headline":"The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+    "summary_80w":"2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+    "region":"Global",
+    "country":"",
+    "category":"price",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-24",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-24",
     "headline":"Cybersecurity and balcony solar lead PV Tech\u2019s top ten stories of 2026",
     "summary_80w":"As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
     "region":"Global",
@@ -2979,38 +3011,6 @@
     ],
     "source_name":"PV-Tech",
     "source_url":"https:\/\/www.pv-tech.org\/longi-himox12-modules-increase-power-efficiency\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
-    "headline":"Rystad Energy forecasts \u2018return to growth\u2019 for solar PV in 2027 and end of \u2018duck curve\u2019",
-    "summary_80w":"Energy consultancy Rystad Energy expects 467GW of new solar PV capacity additions in 2027, a \u201creturn to growth\u201d of 4% after 2026 saw a market contraction.",
-    "region":"Global",
-    "country":"",
-    "category":"market",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/rystad-energy-forecasts-return-growth-pv-2027-end-of-duck-curve\/",
     "reliability":"trade",
     "notes":""
   },
