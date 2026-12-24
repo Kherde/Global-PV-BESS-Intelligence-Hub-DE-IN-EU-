@@ -1,5 +1,165 @@
 [
   {
+    "date_utc":"2026-12-24",
+    "headline":"Upstream integration to take centre stage in India\u2019s next solar manufacturing phase in 2027",
+    "summary_80w":"India\u2019s solar manufacturing sector looks towards 2027, with upstream integration and policy continuity expected to drive its next phase.",
+    "region":"India",
+    "country":"IN",
+    "category":"policy",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-24",
+    "impact_score_1to5":4,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/upstream-integration-to-take-centre-stage-in-indias-next-solar-manufacturing-phase-in-2027\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-24",
+    "headline":"Cybersecurity and balcony solar lead PV Tech\u2019s top ten stories of 2026",
+    "summary_80w":"As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-24",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/top-ten-pv-tech-stories-2026\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-24",
+    "headline":"Year in Review: TWAICE on the BESS industry\u2019s shifting approach to battery analytics",
+    "summary_80w":"Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+    "region":"Global",
+    "country":"",
+    "category":"tech",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-24",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-24",
+    "headline":"A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+    "summary_80w":"It\u2019s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-24",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-24",
+    "headline":"Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+    "summary_80w":"Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-24",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "storage"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
     "date_utc":"2026-12-23",
     "headline":"Best of ESN Premium in 2026",
     "summary_80w":"2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we\u2019ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium.",
@@ -193,7 +353,39 @@
   },
   {
     "date_utc":"2026-12-23",
-    "headline":"Year in Review: Organic flow battery tech startup CMBLU on why the market needs more than lithium-ion",
+    "headline":"Year in Review: IPP ContourGlobal on \u2018solar after sunset\u2019 and why Europe needs a better tolling and PPA culture",
+    "summary_80w":"Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&#038;A series.",
+    "region":"Europe",
+    "country":"EU",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-23",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"Energy Storage News",
+    "source_url":"https:\/\/www.energy-storage.news\/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-23",
+    "headline":"Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
     "summary_80w":"Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
     "region":"Global",
     "country":"",
@@ -2824,70 +3016,6 @@
   },
   {
     "date_utc":"2026-12-14",
-    "headline":"Solaer secures up to US$215 million for European renewables portfolio",
-    "summary_80w":"Israeli IPP Solaer has secured up to US$215 million from Phoenix to finance European renewables and storage projects.",
-    "region":"Europe",
-    "country":"EU",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/solaer-secures-up-to-us215-million-for-european-renewables-portfolio\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
-    "headline":"From bifacial to perovskite: SPR targets US solar recycling growth",
-    "summary_80w":"Brett Henderson, the CEO of US-based PV recycling outfit SPR, discusses the company's expansion, future demand and advanced recovery technologies.",
-    "region":"Global",
-    "country":"",
-    "category":"market",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/bifacial-perovskite-spr-targets-us-solar-recycling-growth\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
     "headline":"US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
     "summary_80w":"The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
     "region":"Global",
@@ -3075,134 +3203,6 @@
     ],
     "source_name":"Energy Storage News",
     "source_url":"https:\/\/www.energy-storage.news\/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-11",
-    "headline":"CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
-    "summary_80w":"CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country\u2019s president, Prabowo Subianto.",
-    "region":"Global",
-    "country":"",
-    "category":"tech",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-11",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-10",
-    "headline":"Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
-    "summary_80w":"The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.",
-    "region":"Global",
-    "country":"",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-10",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-10",
-    "headline":"Utility PPC Group brings Greece\u2019s first 4-hour duration large-scale BESS online",
-    "summary_80w":"Greece\u2019s largest electric utility company has brought the southern European country\u2019s first 4-hour duration large-scale battery energy storage system (BESS) into operation.",
-    "region":"Europe",
-    "country":"EU",
-    "category":"tech",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-10",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-10",
-    "headline":"Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland",
-    "summary_80w":"IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.",
-    "region":"Germany",
-    "country":"DE",
-    "category":"project",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-10",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "storage"
-    ],
-    "source_name":"Energy Storage News",
-    "source_url":"https:\/\/www.energy-storage.news\/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland\/",
     "reliability":"trade",
     "notes":""
   }
