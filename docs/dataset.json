@@ -1,5 +1,37 @@
 [
   {
+    "date_utc":"2026-12-29",
+    "headline":"\u2018This year was a small hiccup\u2019 \u2013 ISC Konstanz head on optimism and technology shifts",
+    "summary_80w":"PV Tech spoke with Radovan Kopecek of ISC Konstanz about the challenges of 2026 nad his optimism for 2027.",
+    "region":"Global",
+    "country":"",
+    "category":"tech",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-29",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/this-year-was-a-small-hiccup-isc-konstanz-head-on-optimism-and-technology-shifts\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
     "date_utc":"2026-12-24",
     "headline":"Upstream integration to take centre stage in India\u2019s next solar manufacturing phase in 2027",
     "summary_80w":"India\u2019s solar manufacturing sector looks towards 2027, with upstream integration and policy continuity expected to drive its next phase.",
@@ -2849,39 +2881,6 @@
     ],
     "source_name":"Energy Storage News",
     "source_url":"https:\/\/www.energy-storage.news\/australia-trims-cheaper-home-batteries-program-by-au3-2-billion-in-myefo\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
-    "headline":"EU awards cross-border tender deals to 500MW solar PV capacity",
-    "summary_80w":"The European Union (EU) has selected seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria to receive \u20ac38.18 million (US$41 million) of funding.",
-    "region":"Europe",
-    "country":"EU",
-    "category":"tender",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":4,
-    "tags":[
-      "utility-scale",
-      "PV",
-      "storage"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/eu-awards-cross-border-tender-deals-to-500mw-solar-pv-capacity\/",
     "reliability":"trade",
     "notes":""
   },
