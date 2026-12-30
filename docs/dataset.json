@@ -1,5 +1,37 @@
 [
   {
+    "date_utc":"2026-12-30",
+    "headline":"The PV Review, 2026: Solar PV lifts off to space propelled by satellite boom",
+    "summary_80w":"The boom in the global satellite industry has made space-based solar one of the industry's hot topics in 2026.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-30",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/pv-review-2026-solar-pv-space-satellite-boom\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
     "date_utc":"2026-12-29",
     "headline":"The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring",
     "summary_80w":"This year inverters became an instrument of industrial policy and a matter of national security.",
@@ -2978,38 +3010,6 @@
     ],
     "source_name":"PV-Tech",
     "source_url":"https:\/\/www.pv-tech.org\/t1-energy-files-section-232-onshoring-plan-us-commerce\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
-    "headline":"Solar recycling looks to the next generation of PV technology",
-    "summary_80w":"US recycler SPR is exploring solutions to prepare for the recycling challenges posed by emerging perovskite solar technologies.",
-    "region":"Global",
-    "country":"",
-    "category":"tech",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/solar-recycling-looks-to-the-next-generation-of-pv-technology\/",
     "reliability":"trade",
     "notes":""
   },
