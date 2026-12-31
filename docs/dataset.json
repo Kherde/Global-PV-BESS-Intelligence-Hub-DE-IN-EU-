@@ -1,5 +1,101 @@
 [
   {
+    "date_utc":"2026-12-31",
+    "headline":"The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe\u2019s solar developers",
+    "summary_80w":"In 2026, Europe\u2019s solar developers faced tough market conditions, leading to some high-profile insolvencies.",
+    "region":"Europe",
+    "country":"EU",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-31",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-31",
+    "headline":"More change on the horizon: Aurora Solar on opportunities and challenges in European residential solar",
+    "summary_80w":"PV Tech speaks to Aurora Solar's Sudeep Deshpande about residential solar and how the sector is set to be 'dynamic' in 2027.",
+    "region":"Europe",
+    "country":"EU",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-31",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/more-change-horizon-aurora-solar-opportunities-challenges-european-residential-solar\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-30",
+    "headline":"How US solar showed its resilience in 2026",
+    "summary_80w":"After the policy turbulence of 2025, US solar showed its fundamental value in 2026 as an answer to the country\u2019s affordability crisis, says Vote Solar executive director Sean Garren DeKrey.",
+    "region":"Global",
+    "country":"",
+    "category":"policy",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-30",
+    "impact_score_1to5":4,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/how-us-solar-showed-its-resilience-in-2026\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
     "date_utc":"2026-12-30",
     "headline":"The PV Review, 2026: Solar PV lifts off to space propelled by satellite boom",
     "summary_80w":"The boom in the global satellite industry has made space-based solar one of the industry's hot topics in 2026.",
@@ -2535,38 +2631,6 @@
   },
   {
     "date_utc":"2026-12-15",
-    "headline":"US Policy Focus: solar tax credits could be back on the table after the midterms",
-    "summary_80w":"Following the Democratic sweep in the US midterms, clean energy lobby groups have turned their attention to securing victories in the new Congress.",
-    "region":"Global",
-    "country":"",
-    "category":"policy",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-15",
-    "impact_score_1to5":4,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/us-policy-focus-solar-tax-credits-on-table-after-midterms\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-15",
     "headline":"PV module imports to Brazil down 41% in first nine months to 7.6GW",
     "summary_80w":"Solar module imports to Brazil have declined significantly in the first nine months of 2026, according to PV research and consultancy firm Greener.",
     "region":"Global",
@@ -2945,71 +3009,6 @@
     ],
     "source_name":"Energy Storage News",
     "source_url":"https:\/\/www.energy-storage.news\/australia-trims-cheaper-home-batteries-program-by-au3-2-billion-in-myefo\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
-    "headline":"DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park",
-    "summary_80w":"The Dubai Electricity &#038; Water Authority (DEWA) has awarded the lowest LCOE for a solar-plus-storage project at 2.485 US cents per kWh.",
-    "region":"Global",
-    "country":"",
-    "category":"tender",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV",
-      "storage"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/dewa-lowest-solar-plus-storage-lcoe-latest-tender\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-14",
-    "headline":"T1 Energy files Section 232 onshoring plan to US Commerce",
-    "summary_80w":"Solar module manufacturer T1 Energy has filed a Section 232 onshoring plan application with the US Department of Commerce (DoC).",
-    "region":"Global",
-    "country":"",
-    "category":"tech",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-14",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/t1-energy-files-section-232-onshoring-plan-us-commerce\/",
     "reliability":"trade",
     "notes":""
   },
