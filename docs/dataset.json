@@ -1,6 +1,38 @@
 [
   {
     "date_utc":"2026-12-31",
+    "headline":"US manufacturing leads PV Tech\u2019s top five Premium stories of 2026",
+    "summary_80w":"US manufacturing led our coverage this year, as we spoke to the CEOs of SEG Solar, the SEMA Coalition and T1 Energy.",
+    "region":"Global",
+    "country":"",
+    "category":"market",
+    "subtopic":"",
+    "capacity_MW":0,
+    "storage_MWh":0,
+    "project_stage":"NA",
+    "tariff_or_price_local":"",
+    "tariff_or_price_usd":"",
+    "entities":[
+
+    ],
+    "location":{
+      "state_or_l\u00e4nder":"",
+      "city":"",
+      "grid_zone":""
+    },
+    "effective_date":"2026-12-31",
+    "impact_score_1to5":3,
+    "tags":[
+      "utility-scale",
+      "PV"
+    ],
+    "source_name":"PV-Tech",
+    "source_url":"https:\/\/www.pv-tech.org\/us-manufacturing-pv-tech-top-five-premium-stories-2026\/",
+    "reliability":"trade",
+    "notes":""
+  },
+  {
+    "date_utc":"2026-12-31",
     "headline":"The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe\u2019s solar developers",
     "summary_80w":"In 2026, Europe\u2019s solar developers faced tough market conditions, leading to some high-profile insolvencies.",
     "region":"Europe",
@@ -2786,38 +2818,6 @@
     ],
     "source_name":"PV-Tech",
     "source_url":"https:\/\/www.pv-tech.org\/europe-industrial-accelerator-act-solar-tougher-lanuage\/",
-    "reliability":"trade",
-    "notes":""
-  },
-  {
-    "date_utc":"2026-12-15",
-    "headline":"US solar lobby \u2018optimistic\u2019 about gains under new Congress",
-    "summary_80w":"The US solar industry could be positioned to regain crucial advantages when the Democrats assume control of the US Congress in January.",
-    "region":"Global",
-    "country":"",
-    "category":"market",
-    "subtopic":"",
-    "capacity_MW":0,
-    "storage_MWh":0,
-    "project_stage":"NA",
-    "tariff_or_price_local":"",
-    "tariff_or_price_usd":"",
-    "entities":[
-
-    ],
-    "location":{
-      "state_or_l\u00e4nder":"",
-      "city":"",
-      "grid_zone":""
-    },
-    "effective_date":"2026-12-15",
-    "impact_score_1to5":3,
-    "tags":[
-      "utility-scale",
-      "PV"
-    ],
-    "source_name":"PV-Tech",
-    "source_url":"https:\/\/www.pv-tech.org\/us-solar-lobby-optimistic-about-gains-under-new-congress\/",
     "reliability":"trade",
     "notes":""
   },
